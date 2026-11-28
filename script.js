@@ -1,3 +1,5 @@
+'use strict';
+
 function setLang(lang) {
     document.body.classList.remove('hu', 'en');
     document.body.classList.add(lang);
