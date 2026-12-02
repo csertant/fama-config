@@ -2,7 +2,7 @@
 	<img src="assets/icon_2x.png" alt="fáma logo" width="64" />
 </p>
 
-Curated predefined feed sources for the fáma app
+Curated predefined feed sources for the [fáma](https://github.com/csertant/fama) app.
 
 ## Contributing
 
